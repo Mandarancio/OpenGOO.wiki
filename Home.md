@@ -1,1 +1,11 @@
 Welcome to the OpenGOO wiki!
+## Intro
+OpenGOO is a open source and free clone of [World Of GOO](http://www.worldofgoo.com/), this is a physics puzzle, where the player have to create a "bridge" to lead his goos to the next level.
+
+The primary goal of this project is to understand better the physics engine [Box2D](http://www.box2d.org) and the game developing complexity.
+
+Please help us! **Try the game and give us feedback** (bugs, suggestions, critics and also compliments)
+
+## Pages
+* How to start
+* [How to create a level](https://github.com/Mandarancio/OpenGOO/wiki/How-to-create-a-level)

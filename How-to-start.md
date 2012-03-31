@@ -39,6 +39,7 @@ In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in th
 * Compile and install library
     + `make`
     + `sudo make install` or `su -c "make install"`
+
 ### Building OpenGOO
 
 ## Using the Ubuntu packages

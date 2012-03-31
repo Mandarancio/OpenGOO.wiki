@@ -45,6 +45,43 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
 
 **If you want update your version of OpenGOO you have to redo this procedure!**
 
+**USE CONSOLE**
+
+* Move in your home directory _(not obligatory the **home directory** but in this tutorial we use it)_
+
+    `cd ~`
+
+* Download the code 
+ 
+    `git clone git://github.com/Mandarancio/OpenGOO.git`
+     
+* Configure and compile it
+
+    * `cd ~/OpenGOO/`
+    * `qmake OpenGOO.pro` in some distribution like Fedora `qmake-qt4 OpenGOO.pro`
+    * `make`  
+
+* Install
+
+    * `sudo -s` or `su` (check you are in the same directory of beafore) 
+    * `mkdir /opt/OpenGOO` (create game directory in opt)
+    * `mv OpenGOO /opt/OpenGOO/OpenGOO.bin` (move the executable)
+    * `mv *.index` and `mv *.level` and `mv *.svg` (move the resurce)
+    * Create a script for run OpenGOO 
+        * `touch /usr/bin/OpenGOO` (create file)
+        * modify it with your favorite text editor (I use nano) `nano /usr/bin/OpenGOO` and add this 
+
+            > !/bin/sh
+            >
+            > cd /opt/OpenGOO/
+            >
+            > ./OpenGOO
+        * make it executable `chmod +x /usr/bin/OpenGOO`
+
+##Enjoy It
+Now you can run **OpenGOO** directly from your console simply with `OpenGOO` command!
+
+**Enjoy!**
 
 
 ## Using the Ubuntu packages

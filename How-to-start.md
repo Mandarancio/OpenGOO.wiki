@@ -41,7 +41,7 @@ In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in th
     + `sudo make install` or `su -c "make install"`
 
 ### Building OpenGOO
-This is the procedure to compile the last git version of OpenGOO (**WARNING** sometimes could have serious bug and doesn't work! **Give us feed back!**). 
+This is the procedure to compile the **last git** _(development)_ version of OpenGOO (**WARNING** sometimes could have serious bug and doesn't work! **Give us feed back!**). 
 
 **If you want update your version of OpenGOO you have to redo this procedure!**
 

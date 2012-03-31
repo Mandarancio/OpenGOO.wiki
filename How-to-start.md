@@ -26,4 +26,4 @@ First at all you have to set up your build environment, to do this you have:
     + on Fedora: `yum install qt`
 
 ### Install Box2D
-## Using the Ubuntu packagesHeader 1 Header 2 Header 3 
+## Using the Ubuntu packages

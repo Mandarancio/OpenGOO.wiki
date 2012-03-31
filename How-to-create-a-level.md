@@ -3,6 +3,6 @@
 * Inkscape
     + Ubuntu `sudo apt-get install inkscape` 
     + Fedora `yum install inkscape` 
-    +Archlinux `pacman -S inkscape` 
+    + Archlinux `pacman -S inkscape` 
 
 ## How start:

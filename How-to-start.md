@@ -61,7 +61,7 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
     * `qmake OpenGOO.pro` in some distribution like Fedora `qmake-qt4 OpenGOO.pro`
     * `make`  
 
-* Install **(is not oInstallbligatory you can use OpenGOO from the source folder)**
+* Install **(is not obligatory you can use OpenGOO from the source folder)**
 
     * `sudo -s` or `su` (check you are in the same directory of beafore) 
     * `mkdir /opt/OpenGOO` (create game directory in opt)

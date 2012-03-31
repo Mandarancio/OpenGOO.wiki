@@ -25,5 +25,8 @@ First at all you have to set up your build environment, to do this you have:
     + on Ubuntu: `sudo apt-get install libqt4-core libqt4-gui libqt4-xml libqt4-dev libqt4-opengl libqt4-opengl-dev`
     + on Fedora: `yum install qt`
 
-### Install Box2D
+### Install Box2D v2.2.1
+In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in the repository (so you can check with your package manager) but in the majority of the distribution the repository version is to old (like v2.0.1). **So you probably need to compile and install it!**
+ 
+
 ## Using the Ubuntu packages

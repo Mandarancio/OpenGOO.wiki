@@ -30,7 +30,9 @@ In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in th
 
 * Download the source in your home `$ wget http://box2d.googlecode.com/files/Box2D_v2.2.1.zip`
 * Unzip it `$ unzip Box2D_v2.2.1.zip`
-* Configure `$ cd Box2D_v2.2.1/` and `$ cmake -DCMAKE_INSTALL_PREFIX=/usr -DBOX2D_BUILD_SHARED=ON -DBOX2D_BUILD_STATIC=OFF -DBOX2D_BUILD_EXAMPLES=OFF `
+* Configure 
+    + `$ cd Box2D_v2.2.1/` 
+    + `$ cmake -DCMAKE_INSTALL_PREFIX=/usr -DBOX2D_BUILD_SHARED=ON -DBOX2D_BUILD_STATIC=OFF -DBOX2D_BUILD_EXAMPLES=OFF .`
 
 
 ## Using the Ubuntu packages

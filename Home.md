@@ -7,5 +7,5 @@ The primary goal of this project is to understand better the physics engine [Box
 Please help us! **Try the game and give us feedback** (bugs, suggestions, critics and also compliments)
 
 ## Pages
-* How to start
+* [How to start](https://github.com/Mandarancio/OpenGOO/wiki/How-to-start)
 * [How to create a level](https://github.com/Mandarancio/OpenGOO/wiki/How-to-create-a-level)

@@ -28,7 +28,9 @@ First at all you have to set up your build environment, to do this you have:
 ### Install Box2D v2.2.1
 In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in the repository (so you can check with your package manager) but in the majority of the distribution the repository version is to old (like v2.0.1). **So you probably need to compile and install it!**
 
-* Download the source: http://box2d.googlecode.com/files/Box2D_v2.2.1.zip
- 
+* Download the source in your home `$ wget http://box2d.googlecode.com/files/Box2D_v2.2.1.zip`
+* Unzip it `$ unzip Box2D_v2.2.1.zip`
+* Configure `$ cd Box2D_v2.2.1/` and `$ cmake -DCMAKE_INSTALL_PREFIX=/usr -DBOX2D_BUILD_SHARED=ON -DBOX2D_BUILD_STATIC=OFF -DBOX2D_BUILD_EXAMPLES=OFF `
+
 
 ## Using the Ubuntu packages

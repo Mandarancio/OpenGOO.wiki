@@ -1,4 +1,4 @@
-This is a guide for **GNU/Linux only**, but OpenGOO cand run also on _Windows and Mac OSX **(guide incoming)**_
+This is a guide for **GNU/Linux only**, but OpenGOO can run also on _Windows and Mac OSX **(guide incoming)**_
 
 ## Compiling the source (better way)
 In this way you'll have the last version possible of OpenGOO with all new features.

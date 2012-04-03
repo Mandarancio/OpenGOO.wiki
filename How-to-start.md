@@ -88,4 +88,10 @@ Now you can run **OpenGOO** directly from your console simply with `OpenGOO` com
 **Enjoy!**
 
 
+
+## Installation in Foresight
+  `sudo conary install opengoo=gameway.rpath.org@fl:2`
+
+Start it from menu entry or use 'opengoo' in console
+
 ## Using the Ubuntu packages

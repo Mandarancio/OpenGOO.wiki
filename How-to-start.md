@@ -39,6 +39,8 @@ In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in th
 * Compile and install library
     + `make`
     + `sudo make install` or `su -c "make install"`
+  
+    **NOTE UNDER FEDORA THE LIB FILES (*.so) MUST BE RELINKED IN THE /usr/lib64 (if you use 64bit)**
 
 ### Building OpenGOO
 This is the procedure to compile the **last git** _(development)_ version of OpenGOO (**WARNING** sometimes could have serious bug and doesn't work! **Give us feed back!**). 

@@ -10,8 +10,8 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 
 ### How start:
 * Start Inkscape
-* Set the dimension of the page, it rapresent the display, so I use a standard 1280x1024 (OpenGOO scale at the right dimension) ![Page settings]
-(http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T19%3A59%3A11.jpg)
+* Set the dimension of the page, it rapresent the display, so I use a standard 1280x1024 (OpenGOO scale at the right dimension) 
+    ![Page settings](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T19%3A59%3A11.jpg)
 
 * Now you can add all the elements of the level (the color of this elements is not necesary):
     + The limit of the level (rectangle tool [F4])
@@ -23,35 +23,35 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 * You can also add some background shape with different level (the color of this object will be the color displaied) (line tool [shift + F6])
 
     An example of all the elements:
-![All the basics elements](http://dl.dropbox.com/u/3122897/example.jpg)
+    ![All the basics elements](http://dl.dropbox.com/u/3122897/example.jpg)
 
 * OpenGOO use tag and name for recognize the objects of the level to change this properties open the "object properties" whit [SHIFT + CTRL + O] 
 
-![Object properties example](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T20%3A08%3A44.jpg)
+    ![Object properties example](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T20%3A08%3A44.jpg)
 
 * All the elements have different properties:
     
     + Display is automatic
-    + Limit : Id=limit tag=#limit
-    + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS tag=#startarea  (i.e. RMV-0-15)
+    + Limit : Id=limit label=#limit
+    + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS label=#startarea  (i.e. RMV-0-15)
 
          `the TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)`
 
          `the ID is a number to identify different startarea`
 
          `NUMBEROFGOOS is the number of the goos that start from this area`
-    + Target : id=target:GOAL tag=#target
+    + Target : id=target:GOAL label=#target
 
          `GOAL is the numbar of the goo collected for win` 
 
-    + Ground : id=WhatYouWant tag=#ground
-    + GOO : id=TYPEOFGOO-ID tag=#goo
+    + Ground : id=WhatYouWant label=#ground
+    + GOO : id=TYPEOFGOO-ID label=#goo
          
          `TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)` 
  
          `ID is a number to identify different GOO`
 
-     + Joint : id=J-ID tag=#joint title=GOOID1-GOOID2
+     + Joint : id=J-ID label=#joint title=GOOID1-GOOID2
          
          `ID is just the id of the joint`
          
@@ -60,8 +60,29 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
          example
          ![Example of a Joint definition](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T21%3A04%3A58.jpg)
    
+    + Background : id=WhatYouWant label=#background-LEVEL
+      
+        `LEVEL is the level or the group of the background object it must be an integer` 
 
 ![A complete level!](http://db.tt/Qfcte6oe)
 
+### NEXT STEP:
+Save the file and copy the svg in the OpenGOO binary folder (where you have compiled or installed the game) and change the extension from **svg** to **level**
 
+**WARNING** The game have problem to understand some line object (like background or ground object) if in the xml (yes the svg file really is a xml).
+A path shuld be like this (or at least with m and z maiuscle in the d sector) 
+Some times in the d sector there are some **l** that is **not understand** from OpenGOO
 
+**EXEMPLE OF A RIGHT PATH**
+
+` <path`
+
+...
+
+`d="m -412.25,1357.8083 3640,-30 -77.4728,-375.9688 -911.8702,-125.43559 -989.8905,43.6266 -319.6893,-3.3833 -14.94139,24.51561 -1511.76601,27.11838 z"`
+
+...
+
+`/>`
+
+**CHECK BEFORE WITH A TEXT EDITOR**

@@ -64,7 +64,7 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
       
         `LEVEL is the level or the group of the background object it must be an integer` 
 
-![A complete level!](http://db.tt/Qfcte6oe)
+
 
 ### NEXT STEP:
 Save the file and copy the svg in the OpenGOO binary folder (where you have compiled or installed the game) and change the extension from **svg** to **level**

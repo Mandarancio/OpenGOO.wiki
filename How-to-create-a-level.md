@@ -22,12 +22,23 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 
 * You can also add some background shape with different level (the color of this object will be the color displaied) (line tool [shift + F6])
 
-An example of all the elements:
-![All the basics elements](http://db.tt/gVCCJ2HJ)
+    An example of all the elements:
+![All the basics elements](http://dl.dropbox.com/u/3122897/example.jpg)
 
 * OpenGOO use tag and name for recognize the objects of the level to change this properties open the "object properties" whit [SHIFT + CTRL + O] 
 
 ![Object properties example](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T20%3A08%3A44.jpg)
+
+* All the elements have different properties:
+
+    + Limit : Id=limit tag=#limit
+    + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS tag=#startarea  (i.e. RMV-0-15)
+
+        the TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)
+        the ID is a number to identify different startarea 
+        NUMBEROFGOOS is the number of the goos that start from this area 
+
+
 
 ![A complete level!](http://db.tt/Qfcte6oe)
 

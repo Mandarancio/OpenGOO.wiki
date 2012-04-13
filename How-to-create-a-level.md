@@ -22,7 +22,8 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 
 * You can also add some background shape with different level (the color of this object will be the color displaied) (line tool [shift + F6])
 
-    An example of all the elements:
+    An example of all the elementos:
+
     ![All the basics elements](http://dl.dropbox.com/u/3122897/example.jpg)
 
 * OpenGOO use tag and name for recognize the objects of the level to change this properties open the "object properties" whit [SHIFT + CTRL + O] 
@@ -58,6 +59,7 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
          `GOOID1 and GOOID2 are the id of the two GOO linked with this joint`
     
          example
+
          ![Example of a Joint definition](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T21%3A04%3A58.jpg)
    
     + Background : id=WhatYouWant label=#background-LEVEL

@@ -30,15 +30,38 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 ![Object properties example](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T20%3A08%3A44.jpg)
 
 * All the elements have different properties:
-
+    
+    + Display is automatic
     + Limit : Id=limit tag=#limit
     + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS tag=#startarea  (i.e. RMV-0-15)
 
-        the TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)
-        the ID is a number to identify different startarea 
-        NUMBEROFGOOS is the number of the goos that start from this area 
+         `the TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)`
 
+         `the ID is a number to identify different startarea`
 
+         `NUMBEROFGOOS is the number of the goos that start from this area`
+    + Target : id=target:GOAL tag=#target
+
+         `GOAL is the numbar of the goo collected for win` 
+
+    + Ground : id=WhatYouWant tag=#ground
+    + GOO : id=TYPEOFGOO-ID tag=#goo
+         
+         `TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)` 
+ 
+         `ID is a number to identify different GOO`
+
+     + Joint : id=J-ID tag=#joint title=GOOID1-GOOID2
+         
+         `ID is just the id of the joint`
+         
+         `GOOID1 and GOOID2 are the id of the two GOO linked with this joint`
+    
+         example
+         ![Example of a Joint definition](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T21%3A04%3A58.jpg)
+   
 
 ![A complete level!](http://db.tt/Qfcte6oe)
+
+
 

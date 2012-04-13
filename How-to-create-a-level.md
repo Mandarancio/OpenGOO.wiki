@@ -9,3 +9,5 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Archlinux `pacman -S inkscape` 
 
 ### How start:
+![A complete level!](http://db.tt/Qfcte6oe)
+![All the basics elements](http://db.tt/gVCCJ2HJ)

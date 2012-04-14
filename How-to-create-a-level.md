@@ -36,7 +36,7 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Limit : Id=limit label=#limit
     + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS label=#startarea  (i.e. RMV-0-15)
 
-         `the TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)`
+         `the TYPEOFGOO could be: STD (dynamic, when is linked is unremovible) or RMV (when is linked is removible)`
 
          `the ID is a number to identify different startarea`
 
@@ -48,7 +48,7 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Ground : id=WhatYouWant label=#ground
     + GOO : id=TYPEOFGOO-ID label=#goo
          
-         `TYPEOFGOO could be: DYN (dynamic, when is linked is unremovible) or RMV (when is linked is removible)` 
+         `TYPEOFGOO could be: STD (dynamic, when is linked is unremovible) or RMV (when is linked is removible)` 
  
          `ID is a number to identify different GOO`
 

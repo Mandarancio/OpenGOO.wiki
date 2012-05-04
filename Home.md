@@ -10,4 +10,4 @@ Please help us! **Try the game and give us feedback** (bugs, suggestions, critic
 ## Pages
 * [How to start](https://github.com/Mandarancio/OpenGOO/wiki/How-to-start)
 * [How to create a level](https://github.com/Mandarancio/OpenGOO/wiki/How-to-create-a-level)
-* [Get more levels](https://github.com/Mandarancio/OpenGOO/wiki/Get-more-levels)
+* [Get more levels](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels)

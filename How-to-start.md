@@ -97,3 +97,8 @@ Now you can run **OpenGOO** directly from your console simply with `OpenGOO` com
 Start it from menu entry or use 'opengoo' in console
 
 ## Using the Ubuntu packages
+
+## And now?
+
+Now enjoy the game, if you wanna build new level this is the wiki page : 
+Else if you wanna try new levels go here [GET NEW LEVELS](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels)

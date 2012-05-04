@@ -19,6 +19,8 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Ground (line tool [shift + F6])
     + Goo (circle tool [F5])
     + Joint (line tool [shift + F6])
+    + Background (line tool [shift + F6])
+    + Thorn: obstacles that destroy goos (line tool [shift + F6])
 
 * You can also add some background shape with different level (the color of this object will be the color displaied) (line tool [shift + F6])
 
@@ -65,7 +67,8 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Background : id=WhatYouWant label=#background-LEVEL
       
         `LEVEL is the level or the group of the background object it must be an integer` 
-
+    
+    + Thorn : id=WhatYouWant label=#thorn
 
 
 ### NEXT STEP:
@@ -88,3 +91,8 @@ Some times in the d sector there are some **l** that is **not understand** from 
 `/>`
 
 **CHECK BEFORE WITH A TEXT EDITOR**
+
+
+## Share your levels
+Go [here](http://opengoolevels.comeze.com/) and share your levels !
+The website is made by Clemente Bruno (A big thanks!!)

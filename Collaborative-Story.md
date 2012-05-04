@@ -10,4 +10,5 @@ The goos are naturally curious and start to explore it and search the others goo
 
 ....
 
- 
+### End
+And a happy velociraptor raped Groppi! (Just a joke!)

@@ -5,10 +5,9 @@ I would have a **story mode** in the game with less or more **20 levels**.
 
 ### Introduction
 After a long long travel around the universe our small goos land in a strange and _apparently_ uninhabited planet!
-But douring the land have been dispersed on all the planet!
-The goos are naturally curious and start to explore it and search the others goos!
+But during the landing they got scattered all over the planet
+The goos are naturally curious and begin exploring it in search of the other goos"
 
-....
+[....]
 
 ### End
-And a happy velociraptor raped Groppi! (Just a joke!)

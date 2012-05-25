@@ -38,7 +38,7 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Limit : Id=limit label=#limit
     + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS label=#startarea  (i.e. RMV-0-15)
 
-         `the TYPEOFGOO could be: STD (dynamic, when is linked is unremovible) or RMV (when is linked is removible) and now also BLN (balloon goo)`
+         `the TYPEOFGOO could be: STD (dynamic, when is linked is unremovible) or RMV (when is linked is removible), BLN (balloon goo) and now STK (ultra sticky goo!!)`
 
          `the ID is a number to identify different startarea`
 

@@ -22,6 +22,9 @@ First at all you have to set up your build environment, to do this you have:
     + on Ubuntu: `sudo apt-get install cmake`
     + on Fedora: `yum install cmake`
 
+* to install OpenAL and FreeALUT from repository:
+    + on Fedora: `yum install openal-devel freealut-devel`
+
 * to install Qt4 with the header files from repository
     + on Ubuntu: `sudo apt-get install libqt4-core libqt4-gui libqt4-xml libqt4-dev libqt4-opengl libqt4-opengl-dev`
     + on Fedora: `yum install qt`

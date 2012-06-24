@@ -7,6 +7,7 @@ In this way you'll have the last version possible of OpenGOO with all new featur
 * A standard develop environment 
 * CMake 
 * Qt4 with header files 
+* OpenAL and freealut
 * Box2D v2.2.1 
 * OpenGOO source
 

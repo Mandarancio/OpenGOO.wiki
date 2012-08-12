@@ -77,11 +77,12 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
         * `touch /usr/bin/OpenGOO` (create file)
         * modify it with your favorite text editor (I use nano) `nano /usr/bin/OpenGOO` and add this 
 
-            > #!/bin/sh
-            >
-            > cd /opt/OpenGOO/
-            >
-            > ./OpenGOO
+              `#!/bin/sh`
+               
+               `cd /opt/OpenGOO/`
+              
+              `./OpenGOO`
+        
         * make it executable `chmod +x /usr/bin/OpenGOO`
     * Clean the build directory 
         * `exit` (you return normal user)

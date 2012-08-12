@@ -77,7 +77,7 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
         * `touch /usr/bin/OpenGOO` (create file)
         * modify it with your favorite text editor (I use nano) `nano /usr/bin/OpenGOO` and add this 
 
-            > !/bin/sh
+            > #!/bin/sh
             >
             > cd /opt/OpenGOO/
             >
@@ -90,6 +90,14 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
 
 ##Enjoy It
 Now you can run **OpenGOO** directly from your console simply with `OpenGOO` command!
+
+There are some flag that you can use:
+
+    -debug  (for more debug output)
+    -fps    (to show courrent fps)
+    -opengl (use opengl for more performances)
+    example:
+    ./OpenGOO -opengl -debug
 
 **Enjoy!**
 

@@ -1,4 +1,4 @@
-I'd like to do a little experiment, **I'd like to write the story of the game collaborativly!**
+I'd like to do a little experiment, **I'd like to write the story of the game collaboratively!**
 I would have a **story mode** in the game with less or more **20 levels**.
 
 **Every levels is a part of the story!**

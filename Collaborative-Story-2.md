@@ -16,3 +16,6 @@ Amount: 40
 [....]
 
 End
+
+##Authors
+* [iKlsR](https://github.com/iKlsR)

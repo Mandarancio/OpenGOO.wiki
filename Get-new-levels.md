@@ -1,2 +1,2 @@
-Bruno Clemente is working on a platform to share levels you can finde the sites and maps here:
+Bruno Clemente designed for us a platform for sharing the levels, you can find them here:
 [OpenGOO Levels](http://opengoolevels.comeze.com/)

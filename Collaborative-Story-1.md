@@ -9,3 +9,6 @@ The first group of goos landed next to a canyon. They needed to cross it to join
 [....]
 
 ### End
+
+##Authors
+* [roidelapluie](https://github.com/roidelapluie)

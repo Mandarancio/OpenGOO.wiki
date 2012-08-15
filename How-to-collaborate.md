@@ -1,0 +1,60 @@
+#How to contribute
+You can contribute to OpenGoo in several ways, this page helps you in understand the required contributors and the rules to follow.
+
+## The contributors
+
+Any kind of help is really appreciate, whether you are a programmer, sketcher, musician, writer or an artist in general. Players are really appreciate in reporting bugs or unwanted behaviours too!
+
+Although programmers are the mostly required in the development process, we need sketchers for new or improved artworks and level design, musicians for new sounds and soundtracks, writers for the game story and so on.
+
+### The github account
+
+You need a github account to contribute to OpenGoo even if you aren't a programmer, infact all the tasks are set up and taken on github in the issues' section.
+
+### I'm a player
+#####I'm a player and I just want to report a bug or give my feedback.
+
+With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly onto the official facebook page or in the official mailing list.
+
+### Programmers
+
+Develop new features or improve those presents. Fork the game code and add your code, afterwards push your code back to the orginal branch.
+
+### Sketchers
+
+Draw new artworks or improve those presents then copy your work into the "artworks" folder and push your work onto github.
+A sketcher can work on menu design, goo and level design.
+Keep in mind we want to write a story for the game before develop any level.
+
+[Here](https://github.com/Mandarancio/OpenGOO/wiki/How-to-create-a-level) you can find a tutorial on how design a level. When your level is finished you can upload it [onto this site](http://opengoolevels.comeze.com/).
+
+### Musicians
+
+Same of sketchers, they can compose new sounds or songs for the game and push their work into the right folder of the game. More information will be described in the task.
+
+### Writers
+
+Anyone can write a piece of the story of OpenGoo. The story is built collaboratively so you can edit any level finished or create a new one.
+When a level is completed the graphic design is performed.
+
+With your github account go [here](https://github.com/Mandarancio/OpenGOO/wiki/Collaborative-Story).
+
+## The rules
+
+We want to drive the development process of the game and help the team in finding the tasks to work out.
+
+The development process will be iterative, every iteration will complete a milestone, a list of several goals to achieve (issues).
+
+Issues are described goals a contributor can take and develop directly on github. When a goal is reached the issue is closed.
+
+### Take a task
+
+Every contributor must take a task assigning himself to an open issue.
+
+### Report a bug
+
+If you want to report a bug open a new issue with a description. If you want to fix that issue you can also take the task.
+
+### Suggest an idea
+
+When you want to suggest new ideas open a new issue with a detailed description of the idea. Then wait for approval. You can also take the proposed task.

@@ -92,7 +92,7 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
 ##Enjoy It
 Now you can run **OpenGOO** directly from your console simply with `OpenGOO` command!
 
-There are some flag that you can use:
+There are some flags you can use:
 
     -debug  (for more debug output)
     -fps    (to show courrent fps)

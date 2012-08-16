@@ -14,7 +14,7 @@ You need a github account to contribute to OpenGoo even if you aren't a programm
 ### I'm a player
 #####I'm a player and I just want to report a bug or give my feedback.
 
-With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly onto the official facebook page or in the official mailing list.
+With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly onto the official [facebook](http://www.facebook.com/OpenGoo) page, the [Google+](https://plus.google.com/116142039249930637097/posts) page or in the official mailing list.
 
 ### Programmers
 

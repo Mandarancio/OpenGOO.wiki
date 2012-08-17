@@ -1,4 +1,4 @@
-This is a simple guide to create new level for OpenGOO, now the level are **simple svg files** with some tag inside it.
+This is a simple guide on how create new levels for OpenGOO, the levels are **simple svg files** with some tag inside.
 The easier way to create a level is using [**Inkscape**](http://www.inkscape.org/).
  
 ### What you need

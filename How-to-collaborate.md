@@ -9,7 +9,7 @@ Although programmers are the mostly required in the development process, we need
 
 ### The github account
 
-You need a github account to contribute to OpenGoo even if you aren't a programmer, infact all the tasks are set up and taken on github in the [issues' section](https://github.com/Mandarancio/OpenGOO/issues?sort=comments&state=open).
+You need a github account to contribute to OpenGoo even if you aren't a programmer, infact all the tasks are set up and taken on github in the [issues' section](https://github.com/Mandarancio/OpenGOO/issues?sort=comments&state=open). Filter the page issues with the label filter on the lower left of the page.
 
 ### I'm a player
 #####I'm a player and I just want to report a bug or give my feedback.

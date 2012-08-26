@@ -9,7 +9,7 @@ Although programmers are the mostly required in the development process, we need
 
 ### The github account
 
-You need a github account to contribute to OpenGoo even if you aren't a programmer, infact all the tasks are set up and taken on github in the [issues' section](https://github.com/Mandarancio/OpenGOO/issues?sort=comments&state=open). Filter the page issues with the label filter on the lower left of the page.
+You need a github account to contribute to OpenGoo even if you aren't a programmer, infact all the tasks are set up and taken on github in the [issues' section](https://github.com/Mandarancio/OpenGOO/issues?sort=comments&state=open). Filter the page issues with the labels filter on the lower left side of the page.
 
 ### I'm a player
 #####I'm a player and I just want to report a bug or give my feedback.
@@ -69,4 +69,4 @@ If you want to report a bug open a new issue with a description. If you want to 
 
 ### Suggest an idea
 
-When you want to suggest new ideas open a new issue with a detailed description of the idea. Then wait for approval. You can also take the proposed task.
+When you want to suggest new ideas open a new issue with a detailed description of the idea and mark it with the 'Proposed' label. Then wait for approval. You can also take the proposed task.

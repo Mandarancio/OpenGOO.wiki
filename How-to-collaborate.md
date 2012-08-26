@@ -49,7 +49,19 @@ Issues are described goals a contributor can take and develop directly on github
 
 ### Take a task
 
-Every contributor must take a task assigning himself to an open issue.
+Every contributor must take a task assigning himself to an open issue. Many contributors can work together on the same task, just comment the issue with this syntax:
+    
+      +(#github-name)[#email-address]=#type of contributor.
+
+per every contributor.
+
+If someone leaves the task just comment the issue with:    
+
+      -(#github-name).
+
+Example:  
+
+      +(Mandarancio)[manda.mgf@gmail.com]=coder.
 
 ### Report a bug
 

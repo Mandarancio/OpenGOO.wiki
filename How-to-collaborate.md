@@ -65,7 +65,7 @@ Example:
 
 ### Report a bug
 
-If you want to report a bug open a new issue with a description. If you want to fix that issue you can also take the task.
+If you want to report a bug open a new issue with a description and mark it with the 'Bug' label. If you want to fix that issue you can also take the task.
 
 ### Suggest an idea
 

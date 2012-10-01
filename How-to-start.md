@@ -8,7 +8,6 @@ In this way you'll have the last version possible of OpenGOO with all new featur
 * CMake 
 * Qt4 with header files 
 * OpenAL and freealut
-* Box2D v2.2.1 
 * OpenGOO source
 
 ### Set up build environment 
@@ -28,23 +27,6 @@ First at all you have to set up your build environment, to do this you have:
 * to install Qt4 with the header files from repository
     + on Ubuntu: `sudo apt-get install libqt4-core libqt4-gui libqt4-xml libqt4-dev libqt4-opengl libqt4-opengl-dev`
     + on Fedora: `yum install qt`
-
-### Install Box2D v2.2.1
-In some distribution (like **ArchLinux**) the last version **(v2.2.1)** is in the repository (so you can check with your package manager) but in the majority of the distribution the repository version is too old (like v2.0.1). **So you probably need to compile and install it!**
-
-**USE CONSOLE**
-
-* Download the source in your home `wget http://box2d.googlecode.com/files/Box2D_v2.2.1.zip`
-* Unzip it `unzip Box2D_v2.2.1.zip`
-* Configure 
-    + `cd Box2D_v2.2.1/` 
-    + `cmake -DCMAKE_INSTALL_PREFIX=/usr -DBOX2D_BUILD_SHARED=ON -DBOX2D_BUILD_STATIC=OFF -DBOX2D_BUILD_EXAMPLES=OFF .`
-
-* Compile and install library
-    + `make`
-    + `sudo make install` or `su -c "make install"`
-  
-    **NOTE UNDER FEDORA THE LIB FILES (*.so) MUST BE RELINKED IN THE /usr/lib64 (if you use 64bit)**
 
 ### Building OpenGOO
 This is the procedure to compile the **last git** _(development)_ version of OpenGOO (**WARNING** sometimes could have serious bug and doesn't work! **Give us feed back!**). 

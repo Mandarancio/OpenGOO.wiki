@@ -69,13 +69,14 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
               `./OpenGOO`
         
         * make it executable `chmod +x /usr/bin/OpenGOO`
-    * Clean the build directory 
-        * `exit` (returns to normal user)
-        * `cd ~` or `cd WHERE_YOU_DOWNLOAD_THE_SOURCE`
-        * `rm -rf OpenGOO/`
 
-##Enjoy It
-Now you can run **OpenGOO** directly from your console simply typing the `OpenGOO` command!
+Now you can run **OpenGOO** directly from your console simply typing the `OpenGOO` command!  
+* Clean the build directory  
+    * `exit` (returns to normal user)
+    * `cd ~` or `cd WHERE_YOU_DOWNLOAD_THE_SOURCE`
+    * `rm -rf OpenGOO/`
+
+##Run the game
 
 There are some flags you can use:
 

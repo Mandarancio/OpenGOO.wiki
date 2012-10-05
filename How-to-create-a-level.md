@@ -13,7 +13,7 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 * Set the size of the page, it will represent the display, I'll use a standard 1280x1024 (OpenGOO will scale the svg to the right size) 
     ![Page settings](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T19%3A59%3A11.jpg)
 
-* Now you can draw all the elements that form the level (the color of this elements is not necesary):
+* Now you can draw all the elements that form the level (the color property of these elements is optional):
     + The limit of the level (rectangle tool [F4])
     + Some goos start areas (rectangle tool [F4])
     + Ground (line tool [shift + F6])
@@ -38,19 +38,19 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Limit : Id=limit label=#limit
     + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS label=#startarea  (i.e. RMV-0-15)
 
-         `the TYPEOFGOO could be: STD (dynamic, when its link is unremovable) or RMV (when its linke is removable), BLN (balloon goo) and now STK (ultra sticky goo!!)`
+         `the TYPEOFGOO could be: STD (dynamic, when its link is unremovable) or RMV (when its link is removable), BLN (balloon goo) or STK (ultra sticky goo)`
 
          `the ID is a number to identify different startarea`
 
          `NUMBEROFGOOS is the number of the goos that start from this area`
     + Target : id=target:GOAL label=#target
 
-         `GOAL is the number of goos to be collected for win the level` 
+         `GOAL is the number of goos to be collected for winning the level` 
 
     + Ground : id=WhatYouWant label=#ground
     + GOO : id=TYPEOFGOO-ID label=#goo
          
-         `TYPEOFGOO could be: STD (dynamic, when its link is unremovable) or RMV (when its linke is removable) and now BLN (balloon goo).` 
+         `TYPEOFGOO could be: STD (dynamic, when its link is unremovable) or RMV (when its link is removable) and BLN (balloon goo).` 
  
          `ID is a number to identify different GOO`
 
@@ -74,9 +74,9 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
 ### NEXT STEP:
 Save the file and copy the svg into the OpenGOO binary folder (where you have compiled or installed the game) and change the extension from **svg** to **level**
 
-**WARNING** The game have problem in understanding some line object (like background or ground object) if in the xml (yes the svg file basically is an xml file).
-A path shuld be like this (or at least with m and z maiuscle in the d sector) 
-Some times in the d sector there are some **l** that is **not understand** from OpenGOO
+**WARNING** The game have problem in understanding some line object (like background or ground object) if in the xml (the svg file basically is an xml file).
+A path should be like this (or at least with capital m and capital z in the d sector) 
+Some times in the d sector there are some **l** **not recognized** by OpenGOO.
 
 **EXEMPLE OF A RIGHT PATH**
 

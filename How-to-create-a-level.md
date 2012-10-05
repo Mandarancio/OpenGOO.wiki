@@ -1,4 +1,4 @@
-This is a simple guide on how create new levels for OpenGOO, the levels are **simple svg files** with some tag inside.
+This is a simple guide on how create new levels for OpenGOO, the levels are **simple svg files** with some tags inside.
 The easier way to create a level is using [**Inkscape**](http://www.inkscape.org/).
  
 ### What you need
@@ -8,12 +8,12 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Fedora `yum install inkscape` 
     + Archlinux `pacman -S inkscape` 
 
-### How start:
+### How to start:
 * Start Inkscape
-* Set the dimension of the page, it rapresent the display, so I use a standard 1280x1024 (OpenGOO scale at the right dimension) 
+* Set the size of the page, it will represent the display, I'll use a standard 1280x1024 (OpenGOO will scale the svg to the right size) 
     ![Page settings](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T19%3A59%3A11.jpg)
 
-* Now you can add all the elements of the level (the color of this elements is not necesary):
+* Now you can draw all the elements that form the level (the color of this elements is not necesary):
     + The limit of the level (rectangle tool [F4])
     + Some goos start areas (rectangle tool [F4])
     + Ground (line tool [shift + F6])
@@ -22,13 +22,13 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Background (line tool [shift + F6])
     + Thorn: obstacles that destroy goos (line tool [shift + F6])
 
-* You can also add some background shape with different level (the color of this object will be the color displaied) (line tool [shift + F6])
+* You can also add some background shape using different svg levels (the color of the object will be displayed into the game) (line tool [shift + F6])
 
-    An example of all the elementos:
+    An example of all the elements:
 
     ![All the basics elements](http://dl.dropbox.com/u/3122897/example.jpg)
 
-* OpenGOO use tag and name for recognize the objects of the level to change this properties open the "object properties" whit [SHIFT + CTRL + O] 
+* OpenGOO use tags and names to recognize the objects of the level, change these properties opening the "object properties" with [SHIFT + CTRL + O] 
 
     ![Object properties example](http://dl.dropbox.com/u/3122897/screenshot-2012-04-13T20%3A08%3A44.jpg)
 
@@ -38,19 +38,19 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
     + Limit : Id=limit label=#limit
     + Start area : id=TYPEOFGOO-ID-NUMBEROFGOOS label=#startarea  (i.e. RMV-0-15)
 
-         `the TYPEOFGOO could be: STD (dynamic, when is linked is unremovible) or RMV (when is linked is removible), BLN (balloon goo) and now STK (ultra sticky goo!!)`
+         `the TYPEOFGOO could be: STD (dynamic, when its link is unremovable) or RMV (when its linke is removable), BLN (balloon goo) and now STK (ultra sticky goo!!)`
 
          `the ID is a number to identify different startarea`
 
          `NUMBEROFGOOS is the number of the goos that start from this area`
     + Target : id=target:GOAL label=#target
 
-         `GOAL is the numbar of the goo collected for win` 
+         `GOAL is the number of goos to be collected for win the level` 
 
     + Ground : id=WhatYouWant label=#ground
     + GOO : id=TYPEOFGOO-ID label=#goo
          
-         `TYPEOFGOO could be: STD (dynamic, when is linked is immovable) or RMV (when is linked is removable) and now BLN (balloon goo).` 
+         `TYPEOFGOO could be: STD (dynamic, when its link is unremovable) or RMV (when its linke is removable) and now BLN (balloon goo).` 
  
          `ID is a number to identify different GOO`
 
@@ -66,15 +66,15 @@ The easier way to create a level is using [**Inkscape**](http://www.inkscape.org
    
     + Background : id=WhatYouWant label=#background-LEVEL
       
-        `LEVEL is the level or the group of the background object it must be an integer` 
+        `LEVEL is the level or the group of the background object, it must be an integer` 
     
     + Thorn : id=WhatYouWant label=#thorn
 
 
 ### NEXT STEP:
-Save the file and copy the svg in the OpenGOO binary folder (where you have compiled or installed the game) and change the extension from **svg** to **level**
+Save the file and copy the svg into the OpenGOO binary folder (where you have compiled or installed the game) and change the extension from **svg** to **level**
 
-**WARNING** The game have problem to understand some line object (like background or ground object) if in the xml (yes the svg file really is a xml).
+**WARNING** The game have problem in understanding some line object (like background or ground object) if in the xml (yes the svg file basically is an xml file).
 A path shuld be like this (or at least with m and z maiuscle in the d sector) 
 Some times in the d sector there are some **l** that is **not understand** from OpenGOO
 
@@ -94,5 +94,5 @@ Some times in the d sector there are some **l** that is **not understand** from 
 
 
 ## Share your levels
-Go [here](http://opengoolevels.comeze.com/) and share your levels !
-The website is made by Clemente Bruno (A big thanks!!)
+Go [here](http://opengoolevels.comeze.com/) and share your levels !  
+The website is made by Clemente Bruno (A big thanks!!) 

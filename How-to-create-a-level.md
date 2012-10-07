@@ -94,5 +94,4 @@ Some times in the d sector there are some **l** **not recognized** by OpenGOO.
 
 
 ## Share your levels
-Go [here](http://opengoolevels.comeze.com/) and share your levels !  
-The website is made by Clemente Bruno (A big thanks!!) 
+Go [here](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels) and share your levels !

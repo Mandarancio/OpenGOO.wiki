@@ -51,17 +51,17 @@ Issues are described goals a contributor can take and develop directly on github
 
 Every contributor must take a task assigning himself to an open issue. Many contributors can work together on the same task, just comment the issue with this syntax:
     
-      +(#github-name)[#email-address]=#type_of_contributor; #task_description(optional).
+      +[#github-name](#email-address)=#type_of_contributor; #task_description(optional).
 
 per every contributor.
 
 If someone leaves the task just comment the issue with:    
 
-      -(#github-name).
+      -[#github-name].
 
 Example:  
 
-      +(Mandarancio)[manda.mgf@gmail.com]=coder; sound initialization.
+      +[Mandarancio](manda.mgf@gmail.com)=coder; sound initialization.
 
 ### Report a bug
 

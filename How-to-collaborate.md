@@ -22,9 +22,12 @@ Develop new features or improve those presents. Fork the game code and add your 
 
 ### Sketchers
 
-Draw new artworks or improve those presents then copy your work into the "artworks" folder and push your work onto github.
-A sketcher can work on menu design, goo and level design.
-Keep in mind we want to write a story for the game before develop any level.
+Actually is the most required role. We need game artworks to design the look and shape of the game.
+Artworks can cover menu's concepts, goo's design, banners for youtube's videos or the website and so on.
+
+Take a task marked with the 'sketchers' label in the issues list and put your work in the "artworks" folder when finished. You will find all the information in the issue description.
+
+[Here]() there's the game palette for the colors.
 
 [Here](https://github.com/Mandarancio/OpenGOO/wiki/How-to-create-a-level) you can find a tutorial on how design a level. When your level is finished you can upload it [onto this site](http://opengoolevels.comeze.com/).
 

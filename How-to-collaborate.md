@@ -27,7 +27,7 @@ Artworks can cover menu's concepts, goo's design, banners for youtube's videos o
 
 Take a task marked with the 'sketchers' label in the issues list and put your work in the "artworks" folder when finished. You will find all the information in the issue description.
 
-[Here](http://dl.dropbox.com/u/22799853/OpenGoo_Palettes.pdf) there's the game palette for the colors.
+[Here](http://dl.dropbox.com/u/22799853/OpenGoo_Palettes.pdf) there's the game's palette for the colors.
 
 [Here](https://github.com/Mandarancio/OpenGOO/wiki/How-to-create-a-level) you can find a tutorial on how design a level. When your level is finished you can upload it [onto this site](http://opengoolevels.comeze.com/).
 

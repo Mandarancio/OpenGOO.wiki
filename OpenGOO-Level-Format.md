@@ -18,6 +18,8 @@ Extension of file: .ogl
 
 **Experimental tags:**
 
+* resource (for example link on .png or .ogg file)
+
 ##Tag level
 _Description of tag_
 
@@ -97,3 +99,12 @@ _Description of tag_
 **Base properties:**
 
 **Experimental properties:**
+
+***
+
+##Tag resource
+
+**Base properties:**
+
+* id - id of resource
+* link - for example link on .png or .ogg file

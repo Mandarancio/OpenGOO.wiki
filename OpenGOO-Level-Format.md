@@ -35,7 +35,7 @@ _Description of tag_
 * screenshot – screenshot of level
 * music – music of level
 * gravity – gravity of level
-* time - limit of time
+* time - limit of time ( 0 - no limit of time)
 * rotation
 
 ##Tag startarea

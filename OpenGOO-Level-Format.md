@@ -18,7 +18,7 @@ Extension of file: .ogl
 
 **Experimental tags:**
 
-* resource (for example link on .png or .ogg file)
+* resource
 
 ##Tag level
 _Description of tag_

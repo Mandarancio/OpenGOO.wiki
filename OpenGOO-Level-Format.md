@@ -28,13 +28,12 @@ _Description of tag_
 
 **Experimental properties:**
 
-* rotation
-
 * name – name of level
 * description – description of level
 * screenshot – screenshot of level
 * music – music of level
 * gravity – gravity of level
+* rotation
 
 ##Tag startarea
 _Startarea object uses to define the game start position_

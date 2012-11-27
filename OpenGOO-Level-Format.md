@@ -103,6 +103,7 @@ _Description of tag_
 ***
 
 ##Tag resource
+Description of tag
 
 **Base properties:**
 

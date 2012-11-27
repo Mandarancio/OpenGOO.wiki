@@ -28,6 +28,8 @@ _Description of tag_
 
 **Experimental properties:**
 
+* rotation
+
 * name – name of level
 * description – description of level
 * screenshot – screenshot of level
@@ -60,6 +62,7 @@ _Description of tag_
 **Base properties:**
 
 **Experimental properties:**
+* appearance
 
 ##Tag target
 _Description of tag_

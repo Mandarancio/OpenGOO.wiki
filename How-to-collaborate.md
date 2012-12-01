@@ -5,7 +5,7 @@ You can contribute to OpenGoo in several ways, this page helps you in understand
 
 Any kind of help is really appreciate, whether you are a programmer, sketcher, musician, writer or an artist in general. Players are really appreciate in reporting bugs or unwanted behaviours too!
 
-Although programmers are the mostly required in the development process, we need sketchers for new or improved artworks and level design, musicians for new sounds and soundtracks, writers for the game story and so on.
+Although programmers are the mostly required in the development process, we need sketchers for new or improved artworks and level design, musicians for new sounds and soundtracks and writers for the game story.
 
 ### The github account
 
@@ -14,16 +14,22 @@ You need a github account to contribute to OpenGoo even if you aren't a programm
 ### I'm a player
 #####I'm a player and I just want to report a bug or give my feedback.
 
-With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly onto the official [facebook](http://www.facebook.com/OpenGoo) page, the [Google+](https://plus.google.com/116142039249930637097/posts) page or in the official mailing list.
+With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly on the official [Facebook](http://www.facebook.com/OpenGoo) page or on the [Google+](https://plus.google.com/116142039249930637097/posts) page.
+
+### The mailing list
+
+Everyone must sign up in the official mailing list and say what kind of task they can accomplish. The tasks will be discussed and, in case, taken.
+
+To sign up in the mailing list send an empy email to: opengoo-request@freelists.org with 'subscribe' in the subject field.
 
 ### Programmers
 
-Develop new features or improve those presents. Fork the game code and add your code, afterwards push your code back to the orginal branch.
+Develop new features or improve those presents. Fork the game code and add your code, afterwards push your code back to the original branch.
 
 ### Sketchers
 
 Actually is the most required role. We need game artworks to design the look and shape of the game.
-Artworks can cover menu's concepts, goo's design, banners for youtube's videos or the website and so on.
+Artworks can cover menu's concepts, goo's design, banners for youtube's videos or the website and level design.
 
 Take a task marked with the 'sketchers' label in the issues list and put your work in the "artworks" folder when finished. You will find all the information in the issue description.
 

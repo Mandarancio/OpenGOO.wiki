@@ -20,7 +20,7 @@ With the first alpha of the game a bug reporting system will be included in Open
 
 Everyone must sign up in the official mailing list and say what kind of task they can accomplish. The tasks will be discussed and, in case, taken.
 
-To sign up in the mailing list send an empy email to: opengoo-request@freelists.org with 'subscribe' in the subject field.
+To sign up in the mailing list send an empy email to: opengoo-request@freelists.org with 'subscribe' in the subject field, and write your emails to opengoo@freelists.org
 
 ### Programmers
 

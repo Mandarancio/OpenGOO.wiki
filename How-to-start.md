@@ -32,9 +32,8 @@ First of all you'll have to set up your build environment:
 
 **USE THE CONSOLE**
 
-* Move into your home directory or any folder you like
-
-    `cd ~`
+* Move into your home directory or any folder you like  
+    * `cd ~`
 
 * Download the code 
  
@@ -52,7 +51,7 @@ First of all you'll have to set up your build environment:
     * `mkdir /opt/OpenGOO` (creates the game directory in /opt)
     * `mv OpenGOO /opt/OpenGOO/OpenGOO.bin` (moves the executable)
     * `mv *.index` and `mv *.level` and `mv *.svg` (moves the resurces)
-    * Create a script for running OpenGOO 
+    * Create a script to run OpenGOO 
         * `touch /usr/bin/OpenGOO` (creates an empty text file)
         * modify it with your favorite text editor (I use nano) `nano /usr/bin/OpenGOO` and add this 
 

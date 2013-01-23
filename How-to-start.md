@@ -90,4 +90,4 @@ Start the game from the menu entry or use 'opengoo' in console
 
 ## Levels
 
-Download new levels or [create](How-to-create-a-level) and share yours here:[OpenGOO Levels](http://opengoolevels.comeze.com/)
+Download new levels or [create](How-to-create-a-level) and share yours here: [OpenGOO Levels](http://opengoolevels.comeze.com/)

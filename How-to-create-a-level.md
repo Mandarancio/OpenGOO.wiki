@@ -2,7 +2,7 @@ This is a simple guide on how create new levels for OpenGOO, the levels are **si
 The easier way to create a level is using [**Inkscape**](http://www.inkscape.org/).
  
 ### What you need
-* Last OpenGOO version ([guide](https://github.com/Mandarancio/OpenGOO/wiki/How-to-start))
+* OpenGOO Pre-Alpha 1 version: ([guide](https://github.com/Mandarancio/OpenGOO/wiki/How-to-start))
 * Inkscape
     + Ubuntu `sudo apt-get install inkscape` 
     + Fedora `yum install inkscape` 
@@ -91,7 +91,8 @@ Some times in the d sector there are some **l** **not recognized** by OpenGOO.
 `/>`
 
 **CHECK BEFORE WITH A TEXT EDITOR**
-
+## Play the level
+Put the level in the 'Levels' folder
 
 ## Share your levels
-Go [here](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels) and share your levels !
+Share your levels here: [OpenGOO Levels](http://opengoolevels.comeze.com/)

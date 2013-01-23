@@ -1,12 +1,8 @@
 This is a guide for **GNU/Linux only**, but OpenGOO can also run on _Windows and Mac OSX_  
-Help us writing the guide for these platforms!
 
 ## Compile the source
-In this way you'll have the latest version on repository of OpenGOO with all new features. 
 Mind it could be unstable or buggy and the compilation process could not finish too!
 
-With the first alpha we'll provide the binaries.
- 
 ### What you need
 * A standard development environment
 * CMake 
@@ -94,9 +90,6 @@ There are some flags you can use:
 
 Start the game from the menu entry or use 'opengoo' in console
 
-## Use the Ubuntu packages
-They are located into the 'Packages' folder but they are very old.
+## Levels
 
-## And now?
-
-Now enjoy the game, you can create and share your own [levels](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels), or help us improving the game!
+You can create and share your own [levels](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels).

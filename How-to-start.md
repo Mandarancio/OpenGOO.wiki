@@ -37,7 +37,7 @@ First of all you'll have to set up your build environment:
 
 * Download the code 
  
-    * [Zip archive](https://github.com/Mandarancio/OpenGOO/zipball/master), [Tar archive](https://github.com/Mandarancio/OpenGOO/tarball/master) and extract the files.  
+    * [Zip archive](https://github.com/Mandarancio/OpenGOO/zipball/preAlpha1), [Tar archive](https://github.com/Mandarancio/OpenGOO/tarball/preAlpha1) and extract the files.  
      
 * Configure and compile the game
 

@@ -29,7 +29,6 @@ First of all you'll have to set up your build environment:
     + on Fedora: `yum install qt`
 
 ### Build OpenGOO
-This is the procedure to compile the **last git** _(development)_ version of OpenGOO, repeat the procedure every time you want to update the game.
 
 **USE THE CONSOLE**
 
@@ -39,8 +38,7 @@ This is the procedure to compile the **last git** _(development)_ version of Ope
 
 * Download the code 
  
-    * With git: `git clone git://github.com/Mandarancio/OpenGOO.git`
-    * Without git: [Zip archive](https://github.com/Mandarancio/OpenGOO/zipball/master), [Tar archive](https://github.com/Mandarancio/OpenGOO/tarball/master) and extract the files.  
+    * [Zip archive](https://github.com/Mandarancio/OpenGOO/zipball/master), [Tar archive](https://github.com/Mandarancio/OpenGOO/tarball/master) and extract the files.  
      
 * Configure and compile the game
 
@@ -92,4 +90,4 @@ Start the game from the menu entry or use 'opengoo' in console
 
 ## Levels
 
-You can create and share your own [levels](https://github.com/Mandarancio/OpenGOO/wiki/Get-new-levels).
+Download new levels or [create](How-to-create-a-level) and share yours here:[OpenGOO Levels](http://opengoolevels.comeze.com/)

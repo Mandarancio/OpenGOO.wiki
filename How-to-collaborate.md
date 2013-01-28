@@ -20,8 +20,8 @@ To sign up in the mailing list send an empy email to: opengoo-request@freelists.
 
 ### Report a bug
 
-If you want to report a bug open a new issue with a description and mark it with the 'Bug' label. If you want to fix that issue you can also take the task.
+If you want to report a bug write in the mailing list or open a new issue with a description and mark it with the 'Bug' label. If you want to fix that issue you can also take the task.
 
 ### Suggest an idea
 
-When you want to suggest new ideas open a new issue with a detailed description of the idea and mark it with the 'Proposed' label. Then wait for approval. You can also take the proposed task.
+When you want to suggest new ideas write in the mailing list or open a new issue with a detailed description of the idea and mark it with the 'Proposed' label. Then wait for approval. You can also take the proposed task.

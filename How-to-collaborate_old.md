@@ -1,4 +1,4 @@
-#How to contribute
+# How to contribute
 You can contribute to OpenGoo in several ways, this page helps you in understand the required contributors and the rules to follow.
 
 ## The contributors
@@ -12,7 +12,7 @@ Although programmers are the mostly required in the development process, we need
 You should have a github account to contribute to OpenGoo even if you aren't a programmer, infact all the tasks are set up and taken on github in the [issues' section](https://github.com/Mandarancio/OpenGOO/issues?sort=comments&state=open). Filter the page issues with the labels filter on the lower left side of the page.
 
 ### I'm a player
-#####I'm a player and I just want to report a bug or give my feedback.
+##### I'm a player and I just want to report a bug or give my feedback.
 
 With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly on the official [Facebook](http://www.facebook.com/OpenGoo) page or on the [Google+](https://plus.google.com/116142039249930637097/posts) page.
 

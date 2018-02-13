@@ -1,4 +1,4 @@
-#How to contribute
+# How to contribute
 You can contribute to OpenGoo in several ways, this page helps you in understand the required contributors and the rules to follow.
 
 ## The contributors
@@ -8,7 +8,7 @@ Any kind of help is really appreciate, whether you are a programmer, sketcher, m
 Although programmers are the mostly required in the development process, we need sketchers for new or improved artworks and level design, musicians for new sounds and soundtracks and writers for the game story.
 
 ### I'm a player
-#####I'm a player and I just want to report a bug or give my feedback.
+##### I'm a player and I just want to report a bug or give my feedback.
 
 With the first alpha of the game a bug reporting system will be included in OpenGOO, so far you can write directly on the official [Facebook](http://www.facebook.com/OpenGoo) page or on the [Google+](https://plus.google.com/116142039249930637097/posts) page.
 
